@@ -1,0 +1,9 @@
+{
+  "project": "HeparinCalc",
+  "phase": "Sprint 0 scaffold",
+  "status": "INCOMPLETE_UPLOAD",
+  "clinical_use": "DISABLED",
+  "protocol_status": "NOT_VALIDATED",
+  "therapeutic_rules_enabled": false,
+  "note": "This repository currently contains only the bootstrap README and this status file. The full Sprint 0 source archive has not yet been pushed. Do not use for patient care."
+}
